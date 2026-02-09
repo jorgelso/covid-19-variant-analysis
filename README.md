@@ -22,23 +22,19 @@ standard computational biology libraries in R.
 
 ### Genome Alignment
 Alignment of selected genome regions showing conserved and mutated positions.
-![Genome Alignment](images/genome_alignment_positions_500_650.png)
+![Genome Alignment](images/genome_alignment_positions_500_650.jpg)
 
 ### Variant Similarity Matrix
 Grayscale similarity matrix derived from aligned genomes.
-![Similarity Matrix](images/variant_similarity_matrix.png)
+![Similarity Matrix](images/variant_similarity_matrix.jpg)
 
 ### Phylogenetic Tree
 Neighbor-Joining tree illustrating evolutionary relationships between variants.
-![Phylogenetic Tree](images/phylogenetic_tree_variants.png)
+![Phylogenetic Tree](images/phylogenetic_tree_variants.jpg)
 
 ### Nucleotide Composition
 Relative nucleotide content per variant.
-![Nucleotide Composition](images/nucleotide_composition_variants.png)
-
-### Genome Length Comparison
-Genome length differences across variants.
-![Genome Lengths](images/genome_lengths_by_variant.png)
+![Nucleotide Composition](images/nucleotide_composition_variants.jpg)
 
 ## Technologies
 - R
